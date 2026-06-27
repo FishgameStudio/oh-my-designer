@@ -1,0 +1,52 @@
+# Temporary ignoring
+README.md
+
+# build
+/dist/
+/build/
+/*.egg-info/
+/.eggs/
+/wheels/
+
+# virsual environment
+/.venv/
+/venv/
+/env/
+/.env/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg/
+src/*.egg-info/
+
+# pytest cache
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+.junit.xml
+
+# mypy type checking cache
+.mypy_cache/
+
+# ruff cache
+.ruff_cache/
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
